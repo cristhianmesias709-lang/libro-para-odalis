@@ -183,7 +183,7 @@
       highlights.push(record);saveHighlights();selection.removeAllRanges();renderSpread();showToast('Frase guardada en “Mis resaltados”.');
     }
     async function start(){
-      const response=await fetch('story.json?v=7380a659');if(!response.ok)throw new Error('No se pudo cargar la historia');chapters=await response.json();
+      const response=await fetch('story.json?v=5b4396c8');if(!response.ok)throw new Error('No se pudo cargar la historia');chapters=await response.json();
       const select=byId('chapterSelect');select.replaceChildren();chapters.forEach((chapter,ci)=>{const option=document.createElement('option');option.value=String(ci);option.textContent='Cap. '+String(ci+1).padStart(2,'0')+' · '+chapter.title;select.append(option)});
       makePages();renderSpread();
     }
